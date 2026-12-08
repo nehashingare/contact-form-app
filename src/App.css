@@ -1,0 +1,190 @@
+/* Reset default spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page background - subtle pink */
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg,
+      #fff1f5,
+      #fce7f3,
+      #fdf2f8);
+  font-family: Arial, sans-serif;
+}
+
+/* Contact form card */
+.card {
+  width: 100%;
+  max-width: 600px;
+  padding: 40px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(157, 23, 77, 0.12);
+}
+
+/* Main heading */
+.card h1 {
+  text-align: center;
+  color: #6b21a8;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+/* Form labels */
+.card label {
+  display: block;
+  margin-bottom: 8px;
+  color: #334155;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* Input fields and textarea */
+.card input,
+.card textarea {
+  display: block;
+  width: 100%;
+  padding: 13px 14px;
+  margin-bottom: 20px;
+  border: 1px solid #e5cde5;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #1e293b;
+  -webkit-text-fill-color: #1e293b;
+  opacity: 1;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+  outline: none;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Placeholder text */
+.card input::placeholder,
+.card textarea::placeholder {
+  color: #8b8794;
+  -webkit-text-fill-color: #8b8794;
+  opacity: 1;
+}
+
+/* Focus effect */
+.card input:focus,
+.card textarea:focus {
+  border-color: #a78bfa;
+  background-color: #ffffff;
+  color: #1e293b;
+  -webkit-text-fill-color: #1e293b;
+  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.15);
+  outline: none;
+}
+
+/* Textarea settings */
+.card textarea {
+  resize: vertical;
+  min-height: 120px;
+  line-height: 1.5;
+}
+
+/* Purple submit button */
+.card button {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  background-color: #8b5cf6;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+/* Button hover effect */
+.card button:hover {
+  background-color: #7c3aed;
+  transform: translateY(-2px);
+}
+
+/* Button click effect */
+.card button:active {
+  transform: translateY(0);
+}
+
+/* Error message */
+.error {
+  margin-bottom: 18px;
+  padding: 12px;
+  border-radius: 6px;
+  background-color: #fef2f2;
+  color: #b91c1c;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: left;
+}
+
+/* Submitted details section */
+.summary {
+  margin-top: 28px;
+  padding: 22px;
+  background-color: #faf5ff;
+  border-left: 4px solid #8b5cf6;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+
+/* Submitted details heading */
+.summary h3 {
+  margin-bottom: 15px;
+  color: #6b21a8;
+  font-size: 20px;
+  text-align: left;
+}
+
+/* Submitted details text */
+.summary p {
+  margin-bottom: 10px;
+  color: #334155;
+  font-size: 15px;
+  line-height: 1.7;
+  text-align: left;
+}
+
+/* Submitted details labels */
+.summary strong {
+  color: #6b21a8;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  .page {
+    padding: 20px 12px;
+    align-items: flex-start;
+  }
+
+  .card {
+    padding: 25px 20px;
+    border-radius: 12px;
+  }
+
+  .card h1 {
+    font-size: 27px;
+    margin-bottom: 25px;
+  }
+
+  .card input,
+  .card textarea {
+    font-size: 16px;
+  }
+
+  .summary {
+    padding: 16px;
+  }
+}
