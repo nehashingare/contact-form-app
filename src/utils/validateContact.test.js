@@ -17,7 +17,4 @@ describe("Contact form validation", () => {
   it("rejects an invalid email", () => {
     assert.match(validateContact({ ...valid, email: "neha@" }), /valid email/);
   });
-  it("demonstrates a failing test", () => {
-    assert.equal(2 + 2, 5);
-  });
 });
